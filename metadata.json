@@ -1,0 +1,6 @@
+{
+  "name": "Scholaria",
+  "description": "Collaborative social learning platform for sharing study notes, building team projects, exploring scholarships and career advice, tracking learning progress, and converting PDFs and video lectures into audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
